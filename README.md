@@ -62,3 +62,4 @@ Set the auto-save folder and a dedicated screenshot hotkey on day one. Everythin
 Fastone Capture 10 is a product of its respective publisher. Windows is a trademark of Microsoft Corporation. This page is an independent write-up and is not affiliated with the vendor.
 
 <!-- m:08a1a37798 -->
+
